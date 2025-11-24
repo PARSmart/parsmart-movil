@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude mcp list:*)",
+      "Bash(dir:*)",
+      "Bash(\"C:\\Users\\PC\\.claude\\n8n-env-setup.bat\")",
+      "Bash(gh --version:*)",
+      "Bash(git --version:*)",
+      "Bash(git config:*)",
+      "Bash(winget install:*)",
+      "Bash(git init:*)",
+      "Bash(git branch:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
